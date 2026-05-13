@@ -14,20 +14,20 @@ You will create:
 
 ## Repository / wiki structure
 
-- [Requirements](Requirement.md)
-- [Create the Container Apps Environment + Container App](ACA&ACAE.md)
-- [Create and configure the private DNS zone](DNSZone.md)
-- [Create and configure Application Gateway](AppGateway.md)
+- [Requirements](/Guide&Docs/Requirements.md)
+- [Create the Container Apps Environment + Container App](/Guide&Docs/ACA&ACAE.md)
+- [Create and configure the private DNS zone](/Guide&Docs/DNSZone.md)
+- [Create and configure Application Gateway](/Guide&Docs/AppGateway.md)
 - [Test and troubleshoot](Testing.md)
-- [Architecture diagram and notes](Subfolder3/Architecture.md)
-- [Screenshots index](Subfolder3/Screenshots.md)
+- [Architecture diagram and notes](/Workflow/Architecture.md)
+- [Screenshots index](/Workflow/Images/)
 
 ## Quick start (high level)
 
-1. Complete prerequisites in **[Requirement.md](Requirement.md)**.
-2. Deploy internal **ACAE + Container App** in **[ACA&ACAE.md](ACA&ACAE.md)**.
-3. Configure **Private DNS** so the Application Gateway VNet can resolve the app FQDN in **[DNSZone.md](DNSZone.md)**.
-4. Deploy **Application Gateway** and set backend to the app FQDN in **[AppGateway.md](AppGateway.md)**.
+1. Complete prerequisites in **[Requirement.md](/Guide&Docs/Requirements.md)**.
+2. Deploy internal **ACAE + Container App** in **[ACA&ACAE.md](/Guide&Docs/ACA&ACAE.md)**.
+3. Configure **Private DNS** so the Application Gateway VNet can resolve the app FQDN in **[DNSZone.md](/Guide&Docs/DNSZone.md)**.
+4. Deploy **Application Gateway** and set backend to the app FQDN in **[AppGateway.md](/Guide&Docs/AppGateway.md)**.
 5. Validate end-to-end access and handle common pitfalls in **[Testing.md](Testing.md)**.
 
 ---
